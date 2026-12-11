@@ -1,4 +1,4 @@
-[Mera Tota](https://images.unsplash.com/photo-1452570053594-1b985d6ea890?w=1200&q=80&auto=format&fit=crop)
+![Mera Tota](https://images.unsplash.com/photo-1452570053594-1b985d6ea890?w=1200&q=80&auto=format&fit=crop)
 
 # Welcome to your Expo app 👋
 
